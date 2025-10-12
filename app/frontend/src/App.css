@@ -1,0 +1,182 @@
+.App {
+  text-align: center;
+  min-height: 100vh; /* Full viewport height */
+  background: #282c34;
+  /* Or solid color: background-color: #f0f2f5; */
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 15vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.upload-box {
+  border: 2px dashed #aaa;
+  padding: 30px;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.upload-box {
+  border: 2px dashed #A6B1E1;   /* purple accent */
+  border-radius: 16px;
+  padding: 40px;
+  margin: 30px auto;
+  width: 320px;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.upload-box:hover {
+  border-color: #817cdc; /* darker purple on hover */
+  background: linear-gradient(135deg, #e0e7ff, #fdf4ff);
+}
+
+.upload-label {
+  display: block;
+  padding: 20px;
+  background: linear-gradient(167deg, #fdfbfb, #ebedee);
+  border-radius: 10px;
+  border: 2px solid #6c63ff;
+  text-align: center;
+  font-weight: bold;
+  color: #4e46e5;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-label:hover {
+  background : linear-gradient(167deg, #99a8da, #d3a4de);
+  transform : scale(1.03)
+}
+
+
+.model-select {
+  margin: 20px;
+}
+
+.upscale-btn {
+  background-color: #986ae7;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upscale-btn:hover {
+  background-color: #8022af;
+}
+
+.example-writing {
+  color: #6159f0;
+  font-weight: 650;
+}
+
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 0; 
+}
+
+.preview-box {
+ 
+  height: 400px;
+  width :calc((100vw - 400px)/2);
+  background: linear-gradient(135deg, #0c1be1, #ebedee);
+}
+
+.example-box {
+
+  width : 400px;
+  height: 400px;
+  background:linear-gradient(167deg, #99a8da, #d3a4de);;
+}
+
+.download-box {
+  border : 5px solid;
+  border-color: #8022af;
+  width : vh;
+  height: 200px;
+  border-radius: 6px;
+  margin-top: -200px;
+  background:linear-gradient(167deg, #99a8da, #d3a4de);
+}
+
+
+.result-box {
+ 
+  height: 400px;
+  width :calc((100vw - 400px)/2);
+  background: linear-gradient(135deg,#ebedee,#0c1be1);
+}
+
+.result-writing {
+  color: #3930ec;
+  font-weight: 650;
+
+}
+
+.preview-writing {
+  color: #9691f1;
+  font-weight: 650;
+
+}
+
+.gpu-or-cpu{
+  margin-bottom: 20px;
+}
+
+.choose {
+  color : white;
+  
+}
+
+.model-pick {
+  color: white;
+  
+}
+
+.download{
+  font : bold;
+  font-weight: 750;
+  color: #4e46e5;
+}
